@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/intuitiongame/static/css/main.e6c13ad2.css",
+    "main.js": "/intuitiongame/static/js/main.65ecb0e8.js",
+    "static/js/488.d08b7391.chunk.js": "/intuitiongame/static/js/488.d08b7391.chunk.js",
+    "index.html": "/intuitiongame/index.html",
+    "main.e6c13ad2.css.map": "/intuitiongame/static/css/main.e6c13ad2.css.map",
+    "main.65ecb0e8.js.map": "/intuitiongame/static/js/main.65ecb0e8.js.map",
+    "488.d08b7391.chunk.js.map": "/intuitiongame/static/js/488.d08b7391.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.65ecb0e8.js"
+  ]
+}
